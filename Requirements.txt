@@ -1,0 +1,5 @@
+# Download Openai and tkinter using pip command 
+
+import tkinter as tk
+import os
+from openai import OpenAI
